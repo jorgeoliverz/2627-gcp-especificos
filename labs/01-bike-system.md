@@ -1,4 +1,4 @@
-# Lab 1 – Ciclova's bike system on Cloud SQL
+ # Lab 1 – Ciclova's bike system on Cloud SQL
 
 ⏱ 5 min (part A) + 30 min (part B)
 
